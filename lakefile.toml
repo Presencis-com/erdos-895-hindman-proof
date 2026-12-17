@@ -1,0 +1,24 @@
+name = "presencis_erdos_895_hindman"
+version = "0.1.0"
+keywords = ["math", "lean4", "combinatorics"]
+defaultTargets = ["ChallengeErdos895Hindman", "SolutionErdos895Hindman"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PresencisProofs"
+
+[[lean_lib]]
+name = "ChallengeErdos895Hindman"
+roots = ["ChallengeErdos895Hindman"]
+
+[[lean_lib]]
+name = "SolutionErdos895Hindman"
+roots = ["SolutionErdos895Hindman"]

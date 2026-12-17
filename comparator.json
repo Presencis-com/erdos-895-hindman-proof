@@ -1,0 +1,13 @@
+{
+  "challenge_module": "ChallengeErdos895Hindman",
+  "solution_module": "SolutionErdos895Hindman",
+  "theorem_names": [
+    "Erdos895.erdos_895.variants.hindman"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

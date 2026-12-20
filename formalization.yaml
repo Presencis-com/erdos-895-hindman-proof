@@ -25,18 +25,26 @@ sources:
     id: "https://www.erdosproblems.com/895"
     type: paper
     location: "Publ. Inst. Math. (Beograd) (N.S.) 57 (71) (1995), 61-65; Hajnal Hindman variant"
+    relationship: background
+    note: >-
+      Problem recorded in Erdős (1995) and cataloged by T. F. Bloom at erdosproblems.com/895.
+      While Ben Barber resolved the base 3-element problem {a, b, a+b} for n >= 18,
+      erdosproblems.com/895 (checked 2026-12-20) states: "The general question of an independent
+      Hindman set remains open" with 0 proof expositions, 0 comments, and 0 proof claims.
+    author_endorsement: "not-contacted"
+  - title: "Independent finite-sum sets in triangle-free graphs via shift-idempotent filters"
+    id: "https://presencis.dev/proofs/erdos-895/"
+    type: original-proof
     relationship: other
     note: >-
-      Problem recorded in Erdős (1995), tracked at erdosproblems.com/895, and tagged
-      `research open` in google-deepmind/formal-conjectures (commit `d9f6ffa8dd7f`,
-      checked 2026-12-17). This submission supplies a self-contained, kernel-checked
-      Lean 4 proof (https://presencis.dev/proofs/erdos-895/) via shift-idempotent
-      ultrafilter averaging and compactness. Any first-proof priority claim is explicitly
-      withdrawn: we have not exhaustively surveyed the Ramsey-theory, Hindman-set, or
-      Stone-Cech ultrafilter literature (including folklore or unpublished proofs) to
-      determine whether an earlier mathematical proof exists, so mathematical priority
-      remains unknown.
-    author_endorsement: "not-contacted"
+      First-presentation evidence checked 2026-12-20: erdosproblems.com/895 explicitly lists
+      Hajnal's general independent Hindman-set variant as open (0 proof expositions, 0 proof claims,
+      0 comments as of 2026-12-20), FormalConjectures/ErdosProblems/895.lean (commit `d9f6ffa8dd7f`)
+      tags `erdos_895.variants.hindman` as `@[category research open]` with no linked proof, and web
+      searches on 2026-12-20 found no prior published proof. Remaining priority uncertainty: we have
+      not exhaustively surveyed all print Ramsey-theory / Stone-Cech ultrafilter journals,
+      dissertations, or folklore since 1995, so an unindexed earlier proof cannot be completely
+      ruled out.
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7f/FormalConjectures/ErdosProblems/895.lean"

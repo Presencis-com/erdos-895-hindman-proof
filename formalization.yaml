@@ -19,21 +19,32 @@ sources:
   - title: "On some problems in combinatorial set theory"
     authors:
       - "Paul Erdős"
+    contributors:
+      - name: "András Hajnal"
+        role: "problem-proposer"
     id: "https://www.erdosproblems.com/895"
     type: paper
-    location: "Publ. Inst. Math. (Beograd) (N.S.) (1995), 61-65; Hajnal Hindman variant"
+    location: "Publ. Inst. Math. (Beograd) (N.S.) 57 (71) (1995), 61-65; Hajnal Hindman variant"
     relationship: other
     note: >-
-      Original problem source tracked in google-deepmind/formal-conjectures
-      (FormalConjectures/ErdosProblems/895.lean).
+      Problem recorded in Erdős (1995), tracked at erdosproblems.com/895, and tagged
+      `research open` in google-deepmind/formal-conjectures (commit `d9f6ffa8dd7f`,
+      checked 2026-12-17). This submission supplies a self-contained, kernel-checked
+      Lean 4 proof (https://presencis.dev/proofs/erdos-895/) via shift-idempotent
+      ultrafilter averaging and compactness. Any first-proof priority claim is explicitly
+      withdrawn: we have not exhaustively surveyed the Ramsey-theory, Hindman-set, or
+      Stone-Cech ultrafilter literature (including folklore or unpublished proofs) to
+      determine whether an earlier mathematical proof exists, so mathematical priority
+      remains unknown.
     author_endorsement: "not-contacted"
-  - title: "Independent finite-sum sets in triangle-free graphs via shift-idempotent filters"
-    type: original-proof
-    relationship: other
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7f/FormalConjectures/ErdosProblems/895.lean"
+    relationship: "builds-on"
     note: >-
-      Original machine-checked Lean 4 proof produced at Presencis Ltd
-      (https://presencis.dev/proofs/erdos-895-hindman/), using zero sorry, zero native_decide,
-      and strictly the three standard axioms [propext, Classical.choice, Quot.sound].
+      Reuses the open theorem statement `erdos_895.variants.hindman` from Google DeepMind's
+      Formal Conjectures repository (commit `d9f6ffa8dd7f`) verbatim and supplies a
+      complete, kernel-checked Lean 4 proof.
 
 status:
   scope: >-
@@ -54,18 +65,19 @@ automation:
     - method: "agent"
       models: ["AI-assisted formalization"]
       tool_setup: >-
-        AI-assisted mathematical discovery and Lean 4 formalization directed, reviewed,
-        and verified by Scott Brown (Presencis Ltd) on leanprover/lean4:v4.36.0 with
-        Mathlib v4.36.0.
+        AI-assisted proof search and Lean 4 formalization directed and checked by
+        Scott Brown (Presencis Ltd) on leanprover/lean4:v4.36.0 with Mathlib v4.36.0.
   notes: >-
     AI models assisted with proof search and Lean 4 formalization under human direction
     by Scott Brown (Presencis Ltd), with full Lean 4 kernel and Comparator verification.
 
 review:
-  status: "ai-reviewed"
+  status: "self-assessed"
   reviewers: []
   notes: >-
-    No external human referee review yet; fully kernel-verified in Lean 4.36.0 against
-    standard axioms only with zero native_decide.
+    Self-assessed by the author (Scott Brown) via Lean 4.36.0 kernel verification
+    (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound] only)
+    and Palomar Comparator verification against ChallengeErdos895Hindman.lean. No separate
+    external human referee review or distinct pre-submission AI editorial review was performed.
 
 acknowledgements: "Mathlib4 contributors, the Lean 4 team, and Google DeepMind Formal Conjectures."
